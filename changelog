@@ -1,3 +1,8 @@
+0.1.0-beta.1
+  - Initial beta release promoting the glance card out of alpha.
+  - Consolidates responsive live streaming, touch-friendly and hover PTZ overlay, optical zoom/focus controls, and clip library browser with seeking.
+  - Compatible with hass-foscam v0.1.0-beta.1 or later.
+
 0.1.0-alpha.4
   - Restrict PTZ hover mode to devices with a fine pointer that supports hover; touch users can still toggle PTZ controls explicitly.
   - Let taps in the gaps between PTZ buttons and presets reach the camera preview and trigger the configured action.
